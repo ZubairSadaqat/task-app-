@@ -1,0 +1,6 @@
+{
+  "scope": "x_1521969_task_man",
+  "scopeId": "aeeaf8b6c3413210fc8cd075e4013188",
+  "name": "Task Manager",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}

@@ -1,0 +1,115 @@
+/* Filter Bar Styles */
+.filter-bar {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.filter-section h4 {
+  margin: 0 0 15px 0;
+  color: #2c3e50;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.filter-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 15px;
+  align-items: end;
+}
+
+.search-group,
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filter-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #34495e;
+}
+
+.search-input,
+.filter-select {
+  padding: 10px 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.search-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.search-input {
+  background-color: #f8f9fa;
+}
+
+.search-input::placeholder {
+  color: #95a5a6;
+}
+
+.clear-filters {
+  align-self: end;
+  white-space: nowrap;
+}
+
+/* Priority and Status Badges in Selects */
+.filter-select option[value="high"] {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.filter-select option[value="medium"] {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.filter-select option[value="low"] {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.filter-select option[value="pending"] {
+  color: #95a5a6;
+}
+
+.filter-select option[value="in_progress"] {
+  color: #3498db;
+}
+
+.filter-select option[value="completed"] {
+  color: #27ae60;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .filter-controls {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .clear-filters {
+    align-self: stretch;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter-bar {
+    padding: 15px;
+  }
+  
+  .filter-controls {
+    gap: 10px;
+  }
+}

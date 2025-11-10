@@ -1,0 +1,98 @@
+/* Task List Styles */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.task-list-empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-state {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.empty-state h3 {
+  margin: 0 0 10px 0;
+  color: #7f8c8d;
+  font-size: 1.25rem;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #95a5a6;
+}
+
+.task-group {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.task-group-header {
+  padding: 15px 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.task-group-header h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.task-group-header h3.status-pending {
+  color: #6c757d;
+}
+
+.task-group-header h3.status-pending::before {
+  content: '⏳';
+  font-size: 1.1rem;
+}
+
+.task-group-header h3.status-in_progress {
+  color: #007bff;
+}
+
+.task-group-header h3.status-in_progress::before {
+  content: '🔄';
+  font-size: 1.1rem;
+}
+
+.task-group-header h3.status-completed {
+  color: #28a745;
+}
+
+.task-group-header h3.status-completed::before {
+  content: '✅';
+  font-size: 1.1rem;
+}
+
+.task-group-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .task-list {
+    gap: 20px;
+  }
+  
+  .task-group-header {
+    padding: 12px 15px;
+  }
+  
+  .empty-state {
+    padding: 30px 20px;
+  }
+}
